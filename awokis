@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Green Valley School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Green Valley School</h1>
+        <p>Knowledge • Discipline • Excellence</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Admissions</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Welcome to Our School</h2>
+        <p id="message">Click the button to see today’s message.</p>
+        <button onclick="showMessage()">Show Message</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Green Valley School</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
